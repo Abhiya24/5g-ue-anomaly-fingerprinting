@@ -1,0 +1,30 @@
+Normal calibration pool: 116 | Rogue test set: 60
+Target FPR / conformal alpha: 0.1
+
+=== Running Method A (uncalibrated): per-type OCSVM nu=0.2, threshold=0 ===
+=== Running Method A* (calibrated): per-type OCSVM, threshold at 10th pct of LOO scores ===
+  Per-type calibrated thresholds:
+    ar_vr_headset        threshold=-0.4639
+    asset_tracker        threshold=-0.2835
+    camera               threshold=-0.1764
+    connected_car        threshold=-0.2422
+    drone                threshold=-0.4258
+    fwa_cpe_router       threshold=-0.3210
+    industrial_iot_plc   threshold=-0.5022
+    phone                threshold=-0.3160
+    sensor               threshold=-0.4524
+    smart_lock           threshold=-0.3351
+    smart_meter          threshold=-0.3889
+    voice_assistant      threshold=-0.4229
+=== Running Method B: conformal model ===
+
+Method                                 Churn   Volume   Adaptive   Overall     FPR
+-------------------------------------------------------------------------------------
+A  uncalibrated (nu=0.2)               60/60      0/0        0/0     60/60   71.6%
+A* calibrated (10% FPR target)         60/60      0/0        0/0     60/60   10.3%
+B  conformal (α=0.1)                   44/60      0/0        0/0     44/60    0.0%
+A* OR  B                               60/60      0/0        0/0     60/60   10.3%
+A* AND B                               44/60      0/0        0/0     44/60    0.0%
+
+Note: FPR = fraction of NORMAL identities flagged by each method.
+churn=24, volume_spike=23, adaptive_spike=30 rogue identities total.

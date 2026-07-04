@@ -1,0 +1,64 @@
+--- amf ---
+gnb 1
+
+fivegs_amffunction_mm_confupdate 696
+
+fivegs_amffunction_rm_reginitreq 699
+
+fivegs_amffunction_rm_regemergreq 0
+
+fivegs_amffunction_mm_paging5greq 0
+
+fivegs_amffunction_rm_regperiodreq 0
+
+fivegs_amffunction_mm_confupdatesucc 0
+
+fivegs_amffunction_rm_reginitsucc 696
+--- smf ---
+gn_rx_createpdpcontextreq 0
+
+gn_rx_deletepdpcontextreq 0
+
+gtp1_pdpctxs_active 0
+
+pfcp_peers_active 1
+
+fivegs_smffunction_sm_n4sessionreport 0
+
+ues_active 15
+
+gtp2_sessions_active 0
+
+pfcp_sessions_active 15
+--- pcf ---
+fivegs_pcffunction_pa_policyamassoreq{plmnid="00101",snssai="1"} 696
+
+fivegs_pcffunction_pa_policyamassosucc{plmnid="00101",snssai="1"} 696
+
+fivegs_pcffunction_pa_policysmassoreq{plmnid="00101",snssai="1"} 696
+
+fivegs_pcffunction_pa_policysmassosucc{plmnid="00101",snssai="1"} 696
+
+fivegs_pcffunction_pa_sessionnbr{plmnid="00101",snssai="1"} 15
+
+
+
+
+
+
+--- upf ---
+fivegs_ep_n3_gtp_indatapktn3upf 0
+
+fivegs_ep_n3_gtp_outdatapktn3upf 0
+
+fivegs_upffunction_sm_n4sessionestabreq 696
+
+fivegs_upffunction_sm_n4sessionreport 0
+
+fivegs_upffunction_sm_n4sessionreportsucc 0
+
+fivegs_upffunction_upf_sessionnbr 15
+
+pfcp_peers_active 1
+
+

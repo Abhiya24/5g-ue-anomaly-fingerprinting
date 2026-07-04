@@ -1,0 +1,88 @@
+=== Section 1: scaling ablation (OCSVM, nu=0.2, LOO-CV flagged/n) -- dataset/tracks_run13b.csv ===
+Type             n   global-scaled   per-type-scaled
+phone           10            3/10              8/10
+sensor          10            3/10              6/10
+camera          10            5/10              7/10
+smart_meter     10            2/10              6/10
+ar_vr_headset   10            3/10              6/10
+connected_car   10            6/10              9/10
+industrial_iot_plc  10            2/10              6/10
+drone           10            2/10              8/10
+smart_lock       8            4/8               7/8 
+voice_assistant  10            3/10              6/10
+asset_tracker    9            3/9               7/9 
+fwa_cpe_router  10            3/10              6/10
+
+=== Section 2: multi-model LOO-CV AUC per type per deviation axis -- dataset/tracks_run13b.csv ===
+
+phone:
+  ocsvm_nu0.2_fixed                    AUC_volume=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=1.000
+  isolation_forest                     AUC_volume=0.980
+  lof_novelty                          AUC_volume=1.000
+
+sensor:
+  ocsvm_nu0.2_fixed                    AUC_volume=0.900
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=0.900
+  isolation_forest                     AUC_volume=1.000
+  lof_novelty                          AUC_volume=1.000
+
+camera:
+  ocsvm_nu0.2_fixed                    AUC_volume=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=1.000
+  isolation_forest                     AUC_volume=0.820
+  lof_novelty                          AUC_volume=1.000
+
+smart_meter:
+  ocsvm_nu0.2_fixed                    AUC_volume=0.600
+  ocsvm_nu0.5_tuned      (nu=0.5)      AUC_volume=0.620
+  isolation_forest                     AUC_volume=0.620
+  lof_novelty                          AUC_volume=0.420
+
+ar_vr_headset:
+  ocsvm_nu0.2_fixed                    AUC_volume=0.825
+  ocsvm_nu0.5_tuned      (nu=0.5)      AUC_volume=0.850
+  isolation_forest                     AUC_volume=0.575
+  lof_novelty                          AUC_volume=0.688
+
+connected_car:
+  ocsvm_nu0.2_fixed                    AUC_volume=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=1.000
+  isolation_forest                     AUC_volume=0.840
+  lof_novelty                          AUC_volume=1.000
+
+industrial_iot_plc:
+  ocsvm_nu0.2_fixed                    AUC_volume=0.480
+  ocsvm_nu0.5_tuned      (nu=0.5)      AUC_volume=0.480
+  isolation_forest                     AUC_volume=0.460
+  lof_novelty                          AUC_volume=0.560
+
+drone:
+  ocsvm_nu0.2_fixed                    AUC_volume=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=1.000
+  isolation_forest                     AUC_volume=1.000
+  lof_novelty                          AUC_volume=1.000
+
+smart_lock:
+  ocsvm_nu0.2_fixed                    AUC_volume=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=1.000
+  isolation_forest                     AUC_volume=1.000
+  lof_novelty                          AUC_volume=1.000
+
+voice_assistant:
+  ocsvm_nu0.2_fixed                    AUC_volume=0.725
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=0.725
+  isolation_forest                     AUC_volume=0.800
+  lof_novelty                          AUC_volume=0.775
+
+asset_tracker:
+  ocsvm_nu0.2_fixed                    AUC_volume=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=1.000
+  isolation_forest                     AUC_volume=0.556
+  lof_novelty                          AUC_volume=1.000
+
+fwa_cpe_router:
+  ocsvm_nu0.2_fixed                    AUC_volume=0.240
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_volume=0.240
+  isolation_forest                     AUC_volume=0.360
+  lof_novelty                          AUC_volume=0.260

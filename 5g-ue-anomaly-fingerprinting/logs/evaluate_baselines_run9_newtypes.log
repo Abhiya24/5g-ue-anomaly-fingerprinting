@@ -1,0 +1,32 @@
+=== Section 1: scaling ablation (OCSVM, nu=0.2, LOO-CV flagged/n) -- ../dataset/tracks_run9_newtypes.csv ===
+Type             n   global-scaled   per-type-scaled
+smart_lock      10            5/10              8/10
+voice_assistant  10            5/10              7/10
+asset_tracker   10            5/10              7/10
+fwa_cpe_router  10            3/10              7/10
+
+=== Section 2: multi-model LOO-CV AUC per type per deviation axis -- ../dataset/tracks_run9_newtypes.csv ===
+
+smart_lock:
+  ocsvm_nu0.2_fixed                    AUC_churn=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_churn=1.000
+  isolation_forest                     AUC_churn=0.950
+  lof_novelty                          AUC_churn=1.000
+
+voice_assistant:
+  ocsvm_nu0.2_fixed                    AUC_churn=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_churn=1.000
+  isolation_forest                     AUC_churn=1.000
+  lof_novelty                          AUC_churn=1.000
+
+asset_tracker:
+  ocsvm_nu0.2_fixed                    AUC_churn=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_churn=1.000
+  isolation_forest                     AUC_churn=0.850
+  lof_novelty                          AUC_churn=1.000
+
+fwa_cpe_router:
+  ocsvm_nu0.2_fixed                    AUC_churn=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_churn=1.000
+  isolation_forest                     AUC_churn=1.000
+  lof_novelty                          AUC_churn=1.000

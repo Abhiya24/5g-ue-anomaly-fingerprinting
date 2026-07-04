@@ -1,0 +1,161 @@
+=== Per-device-type fingerprint (mean ± std, raw units) ===
+
+phone (n=28):
+  mean_gap               231.1429 ± 42.7496
+  std_gap                 73.5457 ± 37.1214
+  cv_gap                   0.3180 ± 0.1264
+  mean_duration          176.7476 ± 22.8644
+  mean_n_messages         13.0238 ± 0.1154
+  upf_max_gap            285.8397 ± 42.8508
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          343.6429 ± 78.5731
+
+sensor (n=28):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2851 ± 0.0086
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            306.7015 ± 82.0117
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           20.8571 ± 15.3570
+
+camera (n=28):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2506 ± 0.0618
+  mean_n_messages         12.9286 ± 0.2575
+  upf_max_gap             56.5838 ± 25.5818
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        66856.1429 ± 4881.2371
+
+smart_meter (n=28):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.3011 ± 0.0899
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap              1.9343 ± 0.3724
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets            4.0000 ± 1.0690
+
+ar_vr_headset (n=10):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2958 ± 0.0195
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap             37.3368 ± 5.1112
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        30719.0000 ± 748.7650
+
+industrial_iot_plc (n=10):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2858 ± 0.0169
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap             34.8267 ± 6.5437
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets         1341.8000 ± 49.0424
+
+ar_vr_headset_compromised (n=2):
+  mean_gap               163.2165 ± 13.1758
+  std_gap                 38.5938 ± 21.4596
+  cv_gap                   0.2273 ± 0.1131
+  mean_duration          133.2997 ± 0.1433
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            168.7730 ± 1.6311
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        13305.0000 ± 105.0000
+
+industrial_iot_plc_compromised (n=2):
+  mean_gap               150.6298 ± 3.7264
+  std_gap                 14.3394 ± 0.2993
+  cv_gap                   0.0952 ± 0.0004
+  mean_duration          133.9689 ± 3.3094
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            233.7675 ± 51.7830
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          535.0000 ± 15.0000
+
+connected_car (n=10):
+  mean_gap               744.7003 ± 260.7732
+  std_gap                 24.9930 ± 42.0092
+  cv_gap                   0.0392 ± 0.0658
+  mean_duration          412.0776 ± 102.8984
+  mean_n_messages         13.1000 ± 0.3000
+  upf_max_gap            584.9814 ± 65.4207
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          151.0000 ± 6.6483
+
+drone (n=10):
+  mean_gap                62.4658 ± 4.3162
+  std_gap                 17.8143 ± 5.4200
+  cv_gap                   0.2809 ± 0.0710
+  mean_duration           56.4646 ± 2.3845
+  mean_n_messages         12.9792 ± 0.0230
+  upf_max_gap             63.6427 ± 1.0223
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        49286.0000 ± 1722.5342
+
+connected_car_compromised (n=2):
+  mean_gap               262.1107 ± 23.8485
+  std_gap                178.4143 ± 25.9661
+  cv_gap                   0.6773 ± 0.0374
+  mean_duration          226.8627 ± 18.3136
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            429.1445 ± 253.7928
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           87.0000 ± 17.0000
+
+drone_compromised (n=2):
+  mean_gap                92.9104 ± 1.5062
+  std_gap                 59.5707 ± 11.5300
+  cv_gap                   0.6393 ± 0.1137
+  mean_duration           83.5789 ± 3.3004
+  mean_n_messages         12.9737 ± 0.0263
+  upf_max_gap            335.9963 ± 1.3350
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        15210.0000 ± 790.0000
+
+=== Per-type baseline detectors (One-Class SVM, fit on that type's normal identities only) ===
+  [phone] LOO-CV false-positive rate on held-out normal: 13/28
+  [sensor] LOO-CV false-positive rate on held-out normal: 10/28
+  [camera] LOO-CV false-positive rate on held-out normal: 9/28
+  [smart_meter] LOO-CV false-positive rate on held-out normal: 10/28
+  [ar_vr_headset] LOO-CV false-positive rate on held-out normal: 6/10
+  [connected_car] LOO-CV false-positive rate on held-out normal: 8/10
+  [industrial_iot_plc] LOO-CV false-positive rate on held-out normal: 9/10
+  [drone] LOO-CV false-positive rate on held-out normal: 8/10
+
+=== ar_vr_headset_compromised evaluated against the AR_VR_HEADSET-specific baseline (the type it impersonates) ===
+  001010000000021 (ar_vr_headset_compromised): FLAGGED as deviating from ar_vr_headset baseline
+  001010000000022 (ar_vr_headset_compromised): FLAGGED as deviating from ar_vr_headset baseline
+=== Contrast: ar_vr_headset_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000021 (ar_vr_headset_compromised): NOT flagged (missed)
+  001010000000022 (ar_vr_headset_compromised): NOT flagged (missed)
+
+=== connected_car_compromised evaluated against the CONNECTED_CAR-specific baseline (the type it impersonates) ===
+  001010000000043 (connected_car_compromised): FLAGGED as deviating from connected_car baseline
+  001010000000044 (connected_car_compromised): FLAGGED as deviating from connected_car baseline
+=== Contrast: connected_car_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000043 (connected_car_compromised): FLAGGED
+  001010000000044 (connected_car_compromised): FLAGGED
+
+=== industrial_iot_plc_compromised evaluated against the INDUSTRIAL_IOT_PLC-specific baseline (the type it impersonates) ===
+  001010000000023 (industrial_iot_plc_compromised): FLAGGED as deviating from industrial_iot_plc baseline
+  001010000000024 (industrial_iot_plc_compromised): FLAGGED as deviating from industrial_iot_plc baseline
+=== Contrast: industrial_iot_plc_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000023 (industrial_iot_plc_compromised): FLAGGED
+  001010000000024 (industrial_iot_plc_compromised): FLAGGED
+
+=== drone_compromised evaluated against the DRONE-specific baseline (the type it impersonates) ===
+  001010000000047 (drone_compromised): FLAGGED as deviating from drone baseline
+  001010000000048 (drone_compromised): FLAGGED as deviating from drone baseline
+=== Contrast: drone_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000047 (drone_compromised): FLAGGED
+  001010000000048 (drone_compromised): FLAGGED
+
+  generic-model false positives among the 152 pooled normal identities: 31

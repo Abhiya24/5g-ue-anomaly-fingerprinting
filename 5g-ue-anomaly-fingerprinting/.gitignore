@@ -1,0 +1,35 @@
+# Large binary captures — never commit
+pcaps/
+*.pcap
+*.pcapng
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Presentation source files (edit locally in Keynote)
+*.key
+
+# Docker / environment secrets
+.env
+*.env
+
+# Backup files
+*.bak
+*.save
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Labels: large raw event logs are regenerable from pcaps;
+# keep identities/sessions CSVs (small, useful for reproducibility)
+labels/ground_truth_events*.csv
+labels/*_amfhung_failed.csv
+labels/*_ipbug_failed.csv

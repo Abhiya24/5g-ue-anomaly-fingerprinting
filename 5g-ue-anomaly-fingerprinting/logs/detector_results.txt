@@ -1,0 +1,66 @@
+=== Per-device-type fingerprint (mean ± std, raw units) ===
+
+phone (n=3):
+  mean_gap               241.1825 ± 5.2819
+  std_gap                 94.7260 ± 6.4920
+  cv_gap                   0.3933 ± 0.0331
+  mean_duration          198.3067 ± 0.5062
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            315.6682 ± 14.4100
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          334.6667 ± 82.0461
+
+sensor (n=3):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2768 ± 0.0076
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            314.7935 ± 0.4997
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           20.0000 ± 2.8284
+
+camera (n=3):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2843 ± 0.0018
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap             34.9079 ± 0.1079
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        82666.6667 ± 1885.6181
+
+smart_meter (n=3):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2873 ± 0.0058
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            391.7251 ± 275.6070
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets            6.6667 ± 1.8856
+
+sensor_compromised (n=2):
+  mean_gap               327.3033 ± 4.8030
+  std_gap                 11.9886 ± 3.7032
+  cv_gap                   0.0365 ± 0.0108
+  mean_duration          245.5759 ± 3.5993
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            338.1759 ± 9.5619
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           18.0000 ± 0.0000
+
+=== Per-type baseline detectors (One-Class SVM, fit on that type's normal identities only) ===
+  [phone] LOO-CV false-positive rate on held-out normal: 2/3
+  [sensor] LOO-CV false-positive rate on held-out normal: 2/3
+  [camera] LOO-CV false-positive rate on held-out normal: 3/3
+  [smart_meter] LOO-CV false-positive rate on held-out normal: 3/3
+
+=== sensor_compromised evaluated against the SENSOR-specific baseline (the type it impersonates) ===
+  001010000000013 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000014 (sensor_compromised): FLAGGED as deviating from sensor baseline
+
+=== Contrast: sensor_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000013 (sensor_compromised): FLAGGED
+  001010000000014 (sensor_compromised): FLAGGED
+  generic-model false positives among the 12 pooled normal identities: 4

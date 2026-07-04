@@ -1,0 +1,32 @@
+=== Section 1: scaling ablation (OCSVM, nu=0.2, LOO-CV flagged/n) -- dataset/tracks_run4.csv ===
+Type             n   global-scaled   per-type-scaled
+phone           28            6/28             13/28
+sensor          28            6/28             10/28
+camera          28            7/28              9/28
+smart_meter     28            8/28             10/28
+
+=== Section 2: multi-model LOO-CV AUC per type per deviation axis -- dataset/tracks_run4.csv ===
+
+phone:
+  ocsvm_nu0.2_fixed                    AUC_churn=0.951  AUC_volume=0.996  AUC_combined=0.973
+  ocsvm_nu0.5_tuned      (nu=0.5)      AUC_churn=0.991  AUC_volume=1.000  AUC_combined=0.996
+  isolation_forest                     AUC_churn=0.929  AUC_volume=0.571  AUC_combined=0.750
+  lof_novelty                          AUC_churn=0.982  AUC_volume=1.000  AUC_combined=0.991
+
+sensor:
+  ocsvm_nu0.2_fixed                    AUC_churn=0.893  AUC_volume=0.893  AUC_combined=0.893
+  ocsvm_nu0.5_tuned      (nu=0.5)      AUC_churn=1.000  AUC_volume=0.915  AUC_combined=0.958
+  isolation_forest                     AUC_churn=0.964  AUC_volume=0.897  AUC_combined=0.931
+  lof_novelty                          AUC_churn=1.000  AUC_volume=0.906  AUC_combined=0.953
+
+camera:
+  ocsvm_nu0.2_fixed                    AUC_churn=1.000  AUC_volume=0.804  AUC_combined=0.902
+  ocsvm_nu0.4_tuned      (nu=0.4)      AUC_churn=1.000  AUC_volume=0.839  AUC_combined=0.920
+  isolation_forest                     AUC_churn=0.897  AUC_volume=0.790  AUC_combined=0.844
+  lof_novelty                          AUC_churn=1.000  AUC_volume=0.795  AUC_combined=0.897
+
+smart_meter:
+  ocsvm_nu0.2_fixed                    AUC_churn=0.893  AUC_volume=0.893  AUC_combined=0.893
+  ocsvm_nu0.5_tuned      (nu=0.5)      AUC_churn=1.000  AUC_volume=1.000  AUC_combined=1.000
+  isolation_forest                     AUC_churn=1.000  AUC_volume=0.996  AUC_combined=0.998
+  lof_novelty                          AUC_churn=1.000  AUC_volume=1.000  AUC_combined=1.000

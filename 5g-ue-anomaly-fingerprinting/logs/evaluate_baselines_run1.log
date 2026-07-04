@@ -1,0 +1,14 @@
+=== Section 1: scaling ablation (OCSVM, nu=0.2, LOO-CV flagged/n) -- dataset/tracks_run1.csv ===
+Type             n   global-scaled   per-type-scaled
+phone            3            2/3               3/3 
+sensor           3            2/3               3/3 
+camera           3            3/3               3/3 
+smart_meter      3            3/3               3/3 
+
+=== Section 2: multi-model LOO-CV AUC per type per deviation axis -- dataset/tracks_run1.csv ===
+
+sensor:
+  ocsvm_nu0.2_fixed                    AUC_churn=1.000
+  ocsvm_nu0.05_tuned     (nu=0.05)     AUC_churn=1.000
+  isolation_forest                     AUC_churn=0.000
+  lof_novelty                          AUC_churn=1.000

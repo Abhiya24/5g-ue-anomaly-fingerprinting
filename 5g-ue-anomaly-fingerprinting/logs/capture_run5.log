@@ -1,0 +1,18 @@
+[*] Capturing N2+N3 on host bridge br-28329ea78ff2 for 2300s -> /home/baadalvm/5g-ue-anomaly-fingerprinting/pcaps/run5/n2_n3_20260624_011015.pcap
+[*] Capturing N6 inside upf container (ogstun+ogstun2) for 2300s -> /home/baadalvm/5g-ue-anomaly-fingerprinting/pcaps/run5/n6_20260624_011015.pcap
+tcpdump: listening on br-28329ea78ff2, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+tcpdump: listening on ogstun2, link-type RAW (Raw IP), snapshot length 262144 bytes
+tcpdump: listening on ogstun, link-type RAW (Raw IP), snapshot length 262144 bytes
+1178405 packets captured
+1178526 packets received by filter
+0 packets dropped by kernel
+4 packets captured
+4 packets received by filter
+0 packets dropped by kernel
+784404 packets captured
+784436 packets received by filter
+0 packets dropped by kernel
+[*] Done. Files:
+-rw-rw-r-- 1 baadalvm baadalvm 186157262 Jun 24 01:48 /home/baadalvm/5g-ue-anomaly-fingerprinting/pcaps/run5/n2_n3_20260624_011015.pcap
+-rw-r--r-- 1 baadalvm baadalvm       280 Jun 24 01:48 /home/baadalvm/5g-ue-anomaly-fingerprinting/pcaps/run5/n6_ims_20260624_011015.pcap
+-rw-r--r-- 1 baadalvm baadalvm  78440280 Jun 24 01:48 /home/baadalvm/5g-ue-anomaly-fingerprinting/pcaps/run5/n6_internet_20260624_011015.pcap

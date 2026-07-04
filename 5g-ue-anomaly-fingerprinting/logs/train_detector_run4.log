@@ -1,0 +1,281 @@
+=== Per-device-type fingerprint (mean ± std, raw units) ===
+
+phone (n=28):
+  mean_gap               231.1429 ± 42.7496
+  std_gap                 73.5457 ± 37.1214
+  cv_gap                   0.3180 ± 0.1264
+  mean_duration          176.7476 ± 22.8644
+  mean_n_messages         13.0238 ± 0.1154
+  upf_max_gap            285.8397 ± 42.8508
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          343.6429 ± 78.5731
+
+sensor (n=28):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2851 ± 0.0086
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            306.7015 ± 82.0117
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           20.8571 ± 15.3570
+
+camera (n=28):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2506 ± 0.0618
+  mean_n_messages         12.9286 ± 0.2575
+  upf_max_gap             56.5838 ± 25.5818
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        66856.1429 ± 4881.2371
+
+smart_meter (n=28):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.3011 ± 0.0899
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap              1.9343 ± 0.3724
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets            4.0000 ± 1.0690
+
+sensor_compromised (n=8):
+  mean_gap               332.5814 ± 9.2114
+  std_gap                  9.3852 ± 9.9563
+  cv_gap                   0.0282 ± 0.0301
+  mean_duration          215.0248 ± 20.2606
+  mean_n_messages         12.8750 ± 0.3307
+  upf_max_gap            287.8534 ± 109.3373
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           12.0000 ± 3.0000
+
+phone_compromised (n=8):
+  mean_gap               166.2734 ± 22.8923
+  std_gap                 55.2778 ± 13.5290
+  cv_gap                   0.3295 ± 0.0524
+  mean_duration          137.2750 ± 14.5223
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            231.4857 ± 234.9537
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          118.2500 ± 49.4413
+
+camera_compromised (n=8):
+  mean_gap               196.1748 ± 24.5359
+  std_gap                 30.1220 ± 34.5847
+  cv_gap                   0.1387 ± 0.1278
+  mean_duration          148.2677 ± 8.4948
+  mean_n_messages         12.9375 ± 0.1654
+  upf_max_gap            196.3958 ± 61.4319
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        20500.0000 ± 5809.4750
+
+smart_meter_compromised (n=8):
+  mean_gap               723.5094 ± 21.0936
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration          361.9095 ± 10.5490
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap              1.7535 ± 0.6628
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets            4.0000 ± 2.0000
+
+phone_compromised_volume (n=8):
+  mean_gap               249.7180 ± 34.0422
+  std_gap                 62.5233 ± 11.6368
+  cv_gap                   0.2557 ± 0.0605
+  mean_duration          186.8816 ± 20.1598
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            240.5938 ± 41.3136
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets         1097.7500 ± 190.4191
+
+sensor_compromised_volume (n=8):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2712 ± 0.0110
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            297.8264 ± 12.3533
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           60.0000 ± 0.0000
+
+camera_compromised_volume (n=8):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2966 ± 0.0584
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap             65.0320 ± 42.7673
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        75000.0000 ± 5196.1524
+
+smart_meter_compromised_volume (n=8):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2807 ± 0.0184
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap             27.0573 ± 10.6613
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           19.5000 ± 1.3229
+
+=== Per-type baseline detectors (One-Class SVM, fit on that type's normal identities only) ===
+  [phone] LOO-CV false-positive rate on held-out normal: 13/28
+  [sensor] LOO-CV false-positive rate on held-out normal: 10/28
+  [camera] LOO-CV false-positive rate on held-out normal: 9/28
+  [smart_meter] LOO-CV false-positive rate on held-out normal: 10/28
+
+=== phone_compromised evaluated against the PHONE-specific baseline (the type it impersonates) ===
+  001010000000121 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000122 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000123 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000124 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000125 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000126 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000127 (phone_compromised): FLAGGED as deviating from phone baseline
+  001010000000128 (phone_compromised): FLAGGED as deviating from phone baseline
+=== Contrast: phone_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000121 (phone_compromised): FLAGGED
+  001010000000122 (phone_compromised): FLAGGED
+  001010000000123 (phone_compromised): FLAGGED
+  001010000000124 (phone_compromised): FLAGGED
+  001010000000125 (phone_compromised): FLAGGED
+  001010000000126 (phone_compromised): NOT flagged (missed)
+  001010000000127 (phone_compromised): FLAGGED
+  001010000000128 (phone_compromised): FLAGGED
+
+=== phone_compromised_volume evaluated against the PHONE-specific baseline (the type it impersonates) ===
+  001010000000145 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000146 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000147 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000148 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000149 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000150 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000151 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+  001010000000152 (phone_compromised_volume): FLAGGED as deviating from phone baseline
+=== Contrast: phone_compromised_volume evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000145 (phone_compromised_volume): NOT flagged (missed)
+  001010000000146 (phone_compromised_volume): NOT flagged (missed)
+  001010000000147 (phone_compromised_volume): NOT flagged (missed)
+  001010000000148 (phone_compromised_volume): NOT flagged (missed)
+  001010000000149 (phone_compromised_volume): NOT flagged (missed)
+  001010000000150 (phone_compromised_volume): NOT flagged (missed)
+  001010000000151 (phone_compromised_volume): NOT flagged (missed)
+  001010000000152 (phone_compromised_volume): NOT flagged (missed)
+
+=== sensor_compromised evaluated against the SENSOR-specific baseline (the type it impersonates) ===
+  001010000000113 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000114 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000115 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000116 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000117 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000118 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000119 (sensor_compromised): FLAGGED as deviating from sensor baseline
+  001010000000120 (sensor_compromised): FLAGGED as deviating from sensor baseline
+=== Contrast: sensor_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000113 (sensor_compromised): FLAGGED
+  001010000000114 (sensor_compromised): FLAGGED
+  001010000000115 (sensor_compromised): FLAGGED
+  001010000000116 (sensor_compromised): FLAGGED
+  001010000000117 (sensor_compromised): FLAGGED
+  001010000000118 (sensor_compromised): FLAGGED
+  001010000000119 (sensor_compromised): FLAGGED
+  001010000000120 (sensor_compromised): FLAGGED
+
+=== sensor_compromised_volume evaluated against the SENSOR-specific baseline (the type it impersonates) ===
+  001010000000153 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000154 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000155 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000156 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000157 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000158 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000159 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+  001010000000160 (sensor_compromised_volume): FLAGGED as deviating from sensor baseline
+=== Contrast: sensor_compromised_volume evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000153 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000154 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000155 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000156 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000157 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000158 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000159 (sensor_compromised_volume): NOT flagged (missed)
+  001010000000160 (sensor_compromised_volume): NOT flagged (missed)
+
+=== camera_compromised evaluated against the CAMERA-specific baseline (the type it impersonates) ===
+  001010000000129 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000130 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000131 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000132 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000133 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000134 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000135 (camera_compromised): FLAGGED as deviating from camera baseline
+  001010000000136 (camera_compromised): FLAGGED as deviating from camera baseline
+=== Contrast: camera_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000129 (camera_compromised): FLAGGED
+  001010000000130 (camera_compromised): NOT flagged (missed)
+  001010000000131 (camera_compromised): FLAGGED
+  001010000000132 (camera_compromised): NOT flagged (missed)
+  001010000000133 (camera_compromised): NOT flagged (missed)
+  001010000000134 (camera_compromised): FLAGGED
+  001010000000135 (camera_compromised): NOT flagged (missed)
+  001010000000136 (camera_compromised): NOT flagged (missed)
+
+=== camera_compromised_volume evaluated against the CAMERA-specific baseline (the type it impersonates) ===
+  001010000000161 (camera_compromised_volume): FLAGGED as deviating from camera baseline
+  001010000000162 (camera_compromised_volume): FLAGGED as deviating from camera baseline
+  001010000000163 (camera_compromised_volume): NOT flagged (missed)
+  001010000000164 (camera_compromised_volume): FLAGGED as deviating from camera baseline
+  001010000000165 (camera_compromised_volume): FLAGGED as deviating from camera baseline
+  001010000000166 (camera_compromised_volume): NOT flagged (missed)
+  001010000000167 (camera_compromised_volume): FLAGGED as deviating from camera baseline
+  001010000000168 (camera_compromised_volume): FLAGGED as deviating from camera baseline
+=== Contrast: camera_compromised_volume evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000161 (camera_compromised_volume): FLAGGED
+  001010000000162 (camera_compromised_volume): FLAGGED
+  001010000000163 (camera_compromised_volume): FLAGGED
+  001010000000164 (camera_compromised_volume): NOT flagged (missed)
+  001010000000165 (camera_compromised_volume): FLAGGED
+  001010000000166 (camera_compromised_volume): FLAGGED
+  001010000000167 (camera_compromised_volume): FLAGGED
+  001010000000168 (camera_compromised_volume): NOT flagged (missed)
+
+=== smart_meter_compromised evaluated against the SMART_METER-specific baseline (the type it impersonates) ===
+  001010000000137 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000138 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000139 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000140 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000141 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000142 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000143 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+  001010000000144 (smart_meter_compromised): FLAGGED as deviating from smart_meter baseline
+=== Contrast: smart_meter_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000137 (smart_meter_compromised): FLAGGED
+  001010000000138 (smart_meter_compromised): FLAGGED
+  001010000000139 (smart_meter_compromised): FLAGGED
+  001010000000140 (smart_meter_compromised): FLAGGED
+  001010000000141 (smart_meter_compromised): FLAGGED
+  001010000000142 (smart_meter_compromised): FLAGGED
+  001010000000143 (smart_meter_compromised): FLAGGED
+  001010000000144 (smart_meter_compromised): FLAGGED
+
+=== smart_meter_compromised_volume evaluated against the SMART_METER-specific baseline (the type it impersonates) ===
+  001010000000169 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000170 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000171 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000172 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000173 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000174 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000175 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+  001010000000176 (smart_meter_compromised_volume): FLAGGED as deviating from smart_meter baseline
+=== Contrast: smart_meter_compromised_volume evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000169 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000170 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000171 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000172 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000173 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000174 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000175 (smart_meter_compromised_volume): NOT flagged (missed)
+  001010000000176 (smart_meter_compromised_volume): NOT flagged (missed)
+
+  generic-model false positives among the 112 pooled normal identities: 25

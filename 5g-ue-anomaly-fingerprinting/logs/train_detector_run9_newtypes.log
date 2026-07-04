@@ -1,0 +1,117 @@
+=== Per-device-type fingerprint (mean ± std, raw units) ===
+
+smart_lock (n=10):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.3160 ± 0.0120
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            389.7493 ± 67.2752
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           26.4000 ± 6.2482
+
+voice_assistant (n=10):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.3000 ± 0.0068
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            109.2680 ± 38.5811
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          934.0000 ± 92.1086
+
+asset_tracker (n=10):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2990 ± 0.0090
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            431.9137 ± 29.2888
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets            8.8000 ± 1.6000
+
+fwa_cpe_router (n=10):
+  mean_gap                 0.0000 ± 0.0000
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration            0.2980 ± 0.0044
+  mean_n_messages         12.9000 ± 0.3000
+  upf_max_gap             21.5753 ± 16.7725
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets       121758.4000 ± 5960.4476
+
+smart_lock_compromised (n=2):
+  mean_gap               378.1879 ± 58.5653
+  std_gap                117.3474 ± 56.1924
+  cv_gap                   0.2943 ± 0.1030
+  mean_duration          265.5512 ± 25.7352
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            432.0337 ± 99.9989
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           20.0000 ± 4.0000
+
+voice_assistant_compromised (n=2):
+  mean_gap               217.8615 ± 6.6164
+  std_gap                 25.6143 ± 4.7156
+  cv_gap                   0.1183 ± 0.0252
+  mean_duration          181.6337 ± 5.5153
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            240.1712 ± 0.8054
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets          245.0000 ± 5.0000
+
+asset_tracker_compromised (n=2):
+  mean_gap               625.7929 ± 31.3277
+  std_gap                  0.0000 ± 0.0000
+  cv_gap                   0.0000 ± 0.0000
+  mean_duration          313.0535 ± 15.6621
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            609.7690 ± 6.3368
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets           10.0000 ± 2.0000
+
+fwa_cpe_router_compromised (n=2):
+  mean_gap               193.4933 ± 5.4195
+  std_gap                 16.1347 ± 0.0642
+  cv_gap                   0.0834 ± 0.0020
+  mean_duration          163.5655 ± 2.2859
+  mean_n_messages         13.0000 ± 0.0000
+  upf_max_gap            165.8002 ± 2.7681
+  upf_min_gap              0.0000 ± 0.0000
+  upf_n_packets        36000.0000 ± 0.0000
+
+=== Per-type baseline detectors (One-Class SVM, fit on that type's normal identities only) ===
+  [smart_lock] LOO-CV false-positive rate on held-out normal: 8/10
+  [voice_assistant] LOO-CV false-positive rate on held-out normal: 7/10
+  [asset_tracker] LOO-CV false-positive rate on held-out normal: 7/10
+  [fwa_cpe_router] LOO-CV false-positive rate on held-out normal: 7/10
+
+=== smart_lock_compromised evaluated against the SMART_LOCK-specific baseline (the type it impersonates) ===
+  001010000000049 (smart_lock_compromised): FLAGGED as deviating from smart_lock baseline
+  001010000000050 (smart_lock_compromised): FLAGGED as deviating from smart_lock baseline
+=== Contrast: smart_lock_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000049 (smart_lock_compromised): FLAGGED
+  001010000000050 (smart_lock_compromised): FLAGGED
+
+=== voice_assistant_compromised evaluated against the VOICE_ASSISTANT-specific baseline (the type it impersonates) ===
+  001010000000051 (voice_assistant_compromised): FLAGGED as deviating from voice_assistant baseline
+  001010000000052 (voice_assistant_compromised): FLAGGED as deviating from voice_assistant baseline
+=== Contrast: voice_assistant_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000051 (voice_assistant_compromised): FLAGGED
+  001010000000052 (voice_assistant_compromised): FLAGGED
+
+=== asset_tracker_compromised evaluated against the ASSET_TRACKER-specific baseline (the type it impersonates) ===
+  001010000000053 (asset_tracker_compromised): FLAGGED as deviating from asset_tracker baseline
+  001010000000054 (asset_tracker_compromised): FLAGGED as deviating from asset_tracker baseline
+=== Contrast: asset_tracker_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000053 (asset_tracker_compromised): FLAGGED
+  001010000000054 (asset_tracker_compromised): FLAGGED
+
+=== fwa_cpe_router_compromised evaluated against the FWA_CPE_ROUTER-specific baseline (the type it impersonates) ===
+  001010000000055 (fwa_cpe_router_compromised): FLAGGED as deviating from fwa_cpe_router baseline
+  001010000000056 (fwa_cpe_router_compromised): FLAGGED as deviating from fwa_cpe_router baseline
+=== Contrast: fwa_cpe_router_compromised evaluated against a GENERIC detector (fit on ALL benign types pooled) ===
+  001010000000055 (fwa_cpe_router_compromised): FLAGGED
+  001010000000056 (fwa_cpe_router_compromised): FLAGGED
+
+  generic-model false positives among the 40 pooled normal identities: 7
